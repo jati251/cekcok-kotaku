@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <!-- Cekcok Suite Flat Pitch-Black Tile -->
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="#050507" />
+
+  <!-- Cekcok Kotaku: Bold Geometric Citadel Crown (White) + Imperial Gold Crest (#FFB800) -->
+  <!-- Bold geometric 3-turret crown / fortress silhouette -->
+  <path
+    d="M 206 320
+       L 354 456
+       L 512 264
+       L 670 456
+       L 818 320
+       L 764 646
+       H 260
+       Z"
+    fill="#FFFFFF"
+  />
+  <!-- Imperial Gold foundation bar -->
+  <rect x="242" y="694" width="540" height="84" fill="#FFB800" />
+  <!-- Central diamond emblem cut + gold gem -->
+  <polygon points="512,438 576,512 512,586 448,512" fill="#050507" />
+  <polygon points="512,468 550,512 512,556 474,512" fill="#FFB800" />
+</svg>
